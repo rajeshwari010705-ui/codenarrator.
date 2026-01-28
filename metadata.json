@@ -1,0 +1,8 @@
+
+{
+  "name": "CodeNarrator",
+  "description": "A rule-based code interpretation and learning assistant that transforms snippets into stories and visual logic maps using deterministic analysis and AI-driven storytelling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
